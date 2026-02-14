@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "RVTTSSW37K.com.plaintext.cowmonolist",
+        "paths": ["/invite/*"]
+      }
+    ]
+  }
+}
